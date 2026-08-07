@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the method-specific references listed in the documentation."
+title: "Electrolyte-Jiyu2026: AMOEBA Polarizable Force-Field Development for Organic Electrolyte Solvents"
+type: software
+authors:
+  - family-names: Liang
+    given-names: Junbao
+repository-code: "https://github.com/JunbaoLiang/Electrolyte-Jiyu2026"
+date-released: 2026-08-07
+version: "0.1.0"

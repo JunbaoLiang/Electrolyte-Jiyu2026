@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Editors and local settings
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# Private agent and planning state
+.claude/
+.coordination/
+.planning/
+
+# HPC and generated scientific output
+*.log
+*.out
+slurm-*
+*.arc
+*.dyn
+*.dcd
+*.xtc
+*.trr
+*.chk
+*.fchk
+*.gbw
+*.wfn
+*.wfx
+*.cube
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.p
+*.p.gz
+*.sav
+*.tmp
+result/
+results-live/
+
+# Large archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
